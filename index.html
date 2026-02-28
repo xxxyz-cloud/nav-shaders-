@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection — 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div class="cursor-text">view</div>
+  </div>
+
+  <!-- Dynamic background color bloom -->
+  <div class="bg-bloom"></div>
+
+  <!-- WebGL Canvas -->
+  <div class="canvas"></div>
+
+  <div class="container">
+
+    <!-- Vertical side label -->
+    <div class="side-label">
+      <span>collection — 2025</span>
+    </div>
+
+    <!-- Left: image placeholder (rendered by WebGL) -->
+    <div class="image-container">
+      <div class="images">
+        <img src="/images/first.jpg"  alt="" data-title="Bello Spettacolo">
+        <img src="/images/second.jpg" alt="" data-title="Dolce Far Niente">
+        <img src="/images/third.jpg"  alt="" data-title="Sofisticado">
+        <img src="/images/fourth.jpg" alt="" data-title="Magnifico">
+      </div>
+
+      <!-- Slide-up caption -->
+      <div class="image-caption">
+        <span class="caption-inner"></span>
+      </div>
+    </div>
+
+    <!-- Right: Navigation -->
+    <nav class="menu">
+      <a href="#" class="menu-item" data-index="0" data-color="#FF6B8A">
+        <span class="num">01</span>
+        <span class="label">bello spettacolo</span>
+        <span class="rule"></span>
+      </a>
+      <a href="#" class="menu-item" data-index="1" data-color="#00C9B1">
+        <span class="num">02</span>
+        <span class="label">dolce far niente</span>
+        <span class="rule"></span>
+      </a>
+      <a href="#" class="menu-item" data-index="2" data-color="#BAFF47">
+        <span class="num">03</span>
+        <span class="label">sofisticado</span>
+        <span class="rule"></span>
+      </a>
+      <a href="#" class="menu-item" data-index="3" data-color="#FFD600">
+        <span class="num">04</span>
+        <span class="label">magnifico</span>
+        <span class="rule"></span>
+      </a>
+    </nav>
+
+    <!-- Bottom counter -->
+    <div class="counter">
+      <span class="counter-cur">—</span>
+      <span class="counter-sep">/</span>
+      <span class="counter-tot">04</span>
+    </div>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
